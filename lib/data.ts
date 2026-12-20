@@ -78,11 +78,11 @@ export const COMPANY_INFO = {
   shortName: "SHRHEYAS",
   tagline: "Precision Structural Engineering & Turnkey Construction",
   founded: "2008",
-  email: "projects@shrheyasstructural.com",
-  phone: "+91 80 4128 7900",
-  address: "Level 6, Aurelia Stone Tower, Indiranagar 100ft Rd, Bengaluru 560038",
+  email: "projects@shrheyasstructuraldevelopers.com",
+  phone: "+91 9677477499",
+  address: "30 Annie Besant Street, VOC nagar Muthialpet Puducherry 605003 India",
   hours: "Mon – Sat · 09:00 – 18:30 IST",
-  coordinates: "12.9716° N, 77.6412° E",
+  coordinates: "11°56'43.9 N, 79°49'59.6 E",
 };
 
 export const HERO_SLIDES: HeroSlide[] = [

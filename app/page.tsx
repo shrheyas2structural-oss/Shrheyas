@@ -73,7 +73,7 @@ export default function HomePage() {
                     Practice Established
                   </span>
                   <span className="font-display text-2xl font-medium">
-                    Est. 2008 · Bengaluru
+                    Est. 2008 · Puducherry
                   </span>
                 </div>
               </div>
