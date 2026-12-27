@@ -535,27 +535,21 @@ export const JOURNAL_POSTS: JournalPost[] = [
 
 export const LEADERSHIP_TEAM = [
   {
-    name: "Raghavendra Rao, M.Tech (Struct.)",
-    role: "Founder & Chief Structural Principal",
-    experience: "22 Years",
-    bio: "Former lead structural consultant for commercial towers and long-span civic bridges across Bengaluru and Mumbai. Oversees all proof-checking and transfer systems.",
+    name: "Maekeshnathan, M.Sc.,",
+    role: "Founder & Managing Director",
+    experience: "12 Years",
+    bio: "As part of Shrheyas Structural Developers Pvt. Ltd., my vision is to build lasting relationships and create structures that stand as a symbol of quality, strength, and trust.",
   },
   {
-    name: "Deepak Venkatesh, B.E. Civil",
-    role: "Director of EPC & Site Operations",
-    experience: "18 Years",
+    name: "RajaRajeswary Maekeshnathan, B.E. Information Technology",
+    role: "Director of Shrheyas Structural Developers",
+    experience: "10 Years",
     bio: "Specializes in fast-track industrial steel erection, deep basement shoring, and zero-incident safety governance across active multi-site builds.",
   },
   {
-    name: "Ananya Krishnan, M.S. (Earthquake Eng.)",
-    role: "Head of BIM & Performance Seismic Design",
-    experience: "13 Years",
-    bio: "Leads 3D finite-element modeling, BIM Level 400 clash-resolution pipelines, and seismic retrofitting assessments.",
-  },
-  {
-    name: "Karthik Nair",
-    role: "Head of Materials, QA/QC & Procurement",
-    experience: "15 Years",
-    bio: "Directs concrete batching specifications, non-destructive testing labs, and sustainable low-carbon material sourcing.",
+    name: "Couppin Chanemougame, B.E., (Civil Engineer)",
+    role: "Head of Department civil engineering",
+    experience: "45Years",
+    bio: "Couppin is an experienced Civil Engineer who has served in the Public Works Department (PWD), Government of Puducherry. With valuable experience in public infrastructure, construction, and civil engineering works, he brings strong technical knowledge, practical expertise, and a commitment to quality and excellence in every project.",
   },
 ];
